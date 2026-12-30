@@ -10,6 +10,9 @@
 
 ## Try it
 
+[Open the live BuildReceipt demo](https://luxedigitalnest.github.io/buildreceipt-asentum/). The example public artifact is `onchain-source.js` and its test evidence is `example-build-manifest.json`. Their SHA-256 values can be computed locally. No receipt is implied merely by publishing these files.
+
+
 1. Run `node --test buildreceipt.test.cjs frontend.test.cjs` with Node.js 20+.
 2. Open `index.html` in a browser. Select a public build artifact and its public test manifest, set actual test counts, and generate the five arguments.
 3. For an on-chain publish, use the [official explorer contract](https://explorer.asentum.com/address/ase1a70h5hychv96fqejue3m5wx40rflylgk40qrvq) Write panel or [official IDE](https://ide.asentum.com/?contract=ase1a70h5hychv96fqejue3m5wx40rflylgk40qrvq). Confirm the exact testnet transaction in your own wallet; attach **zero ASE** aside from network gas. Do not use real funds or publish private files/digests.

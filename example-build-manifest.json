@@ -1,0 +1,27 @@
+{
+  "schema": "buildreceipt.example.v1",
+  "project": "buildreceipt-asentum",
+  "source_commit": "ac24ad8a180437753c23bbfc5f892b894736fc4e",
+  "artifact": "onchain-source.js",
+  "artifact_sha256": "d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf",
+  "test_command": "node --test buildreceipt.test.cjs frontend.test.cjs",
+  "contract_harness": {
+    "passed": 21,
+    "total": 21
+  },
+  "frontend_harness": {
+    "passed": 8,
+    "total": 8
+  },
+  "passed": 29,
+  "total": 29,
+  "test_scope": "Deterministic local mock contract and frontend harness; not native VM or independent certification",
+  "verified_deployment": {
+    "chain_id": 1423,
+    "tx": "0x385babf32c25b255e0c5f7315446636a5bc1c069e236d7b81b1159fb3349476e",
+    "block": 2960793,
+    "finalized": true
+  },
+  "result": "passed",
+  "date_utc": "2026-12-30"
+}
