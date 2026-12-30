@@ -5,12 +5,12 @@
 ## Status
 
 - Finalized Asentum testnet chain 1423 deployment: [contract](https://explorer.asentum.com/address/ase1a70h5hychv96fqejue3m5wx40rflylgk40qrvq), [receipt](https://explorer.asentum.com/tx/0x385babf32c25b255e0c5f7315446636a5bc1c069e236d7b81b1159fb3349476e), block 2,960,793. `version()` independently returned `buildreceipt-v1` at finalized block 2,960,815; `total()` returned 0 and lookup of an unpublished artifact returned null at finalized block 2,960,833.
-- 21 deterministic contract-harness and 8 frontend-harness tests pass. The local contract harness mocks the documented chain globals; it is not the native validator VM. The on-chain source was retrieved via official JSON-RPC `eth_getCode`, 2,369 UTF-8 bytes, SHA-256 `d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf`. Normalized text matches the tested source (line endings/trailing newline only).
+- 21 deterministic contract-harness and 9 frontend-harness tests pass (the original sample attests 29 checks before the example-button test was added). The local contract harness mocks the documented chain globals; it is not the native validator VM. The on-chain source was retrieved via official JSON-RPC `eth_getCode`, 2,369 UTF-8 bytes, SHA-256 `d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf`. Normalized text matches the tested source (line endings/trailing newline only).
 - No real money is accepted, no automated wallet signatures, no private keys, no uploads. A matching digest does **not** prove independent test success or certify a publisher. Test counts are self-reported. No actual user adoption or rewards are claimed.
 
 ## Try it
 
-[Open the live BuildReceipt demo](https://luxedigitalnest.github.io/buildreceipt-asentum/). The example public artifact is `onchain-source.js` and its test evidence is `example-build-manifest.json`. Their SHA-256 values can be computed locally. No receipt is implied merely by publishing these files.
+[Open the live BuildReceipt demo](https://luxedigitalnest.github.io/buildreceipt-asentum/). The example public artifact is `onchain-source.js` and its test evidence is `example-build-manifest.json`. Their SHA-256 values can be computed locally. A genuine, self-attested example is now [finalized on-chain](https://explorer.asentum.com/tx/0x76bfd9d432e6226a04490a383140016c17b3bfa094e5004227650d3791338e4b) at block 2,960,876. The public manifest hash is `db2bd3962c02adbac267a5f852d6435ae9a5843d327e80fb80df050b6731e41b`; the published artifact hash is `d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf`. Click Load published example and then Read finalized testnet state. The original 29-test self-attestation is confirmed by the finalized lookup; this is not a third-party user or an independent certification.
 
 
 1. Run `node --test buildreceipt.test.cjs frontend.test.cjs` with Node.js 20+.

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "returnValue": {
+    "owner": "0x3ac2fab29961dccda77312726df6e0070b13173c",
+    "artifact": "d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf",
+    "project": "buildreceipt-asentum",
+    "manifest": "db2bd3962c02adbac267a5f852d6435ae9a5843d327e80fb80df050b6731e41b",
+    "passed": 29,
+    "total": 29,
+    "block": "2960876",
+    "revoked": false
+  },
+  "events": [],
+  "gasUsed": "21800",
+  "blockNumber": "2960876",
+  "finalized": true
+}
