@@ -8,6 +8,12 @@
 - 21 deterministic contract-harness and 9 frontend-harness tests pass (the original sample attests 29 checks before the example-button test was added). The local contract harness mocks the documented chain globals; it is not the native validator VM. The on-chain source was retrieved via official JSON-RPC `eth_getCode`, 2,369 UTF-8 bytes, SHA-256 `d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf`. Normalized text matches the tested source (line endings/trailing newline only).
 - No real money is accepted, no automated wallet signatures, no private keys, no uploads. A matching digest does **not** prove independent test success or certify a publisher. Test counts are self-reported. No actual user adoption or rewards are claimed.
 
+## January 2027 improvement
+
+The new 30-second proof walkthrough embeds the exact public artifact and manifest from the December example. It recomputes both SHA-256 digests in the browser, then changes one byte of the manifest to demonstrate why a mismatch must not be trusted. This walkthrough makes no RPC request and does not indicate current revocation status. Live lookup remains separate and clears stale evidence when a new lookup starts; superseded responses cannot overwrite the latest result.
+
+The new frontend regression tests cover original and tampered examples, failure clearing and out-of-order network responses. The complete local suite now has 34 checks (21 contract-harness and 13 frontend-harness). The original on-chain receipt remains unchanged and attests the earlier 29 checks, not these new ones.
+
 ## Try it
 
 [Open the live BuildReceipt demo](https://luxedigitalnest.github.io/buildreceipt-asentum/). The example public artifact is `onchain-source.js` and its test evidence is `example-build-manifest.json`. Their SHA-256 values can be computed locally. A genuine, self-attested example is now [finalized on-chain](https://explorer.asentum.com/tx/0x76bfd9d432e6226a04490a383140016c17b3bfa094e5004227650d3791338e4b) at block 2,960,876. The public manifest hash is `db2bd3962c02adbac267a5f852d6435ae9a5843d327e80fb80df050b6731e41b`; the published artifact hash is `d1516c0cfdda2f487f87f8a9b9fe47030e6bb4b2289f7cb6844b707c63f64ddf`. Click Load published example and then Read finalized testnet state. The original 29-test self-attestation is confirmed by the finalized lookup; this is not a third-party user or an independent certification.
